@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "spearswap",
+  "version": "${version}",
+  "name": "Spear Swap",
+  "description": "Ё: swap to a spear, lunge without hunger loss.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.spearswap.SpearSwap"],
+    "client": ["com.example.spearswap.SpearSwapClient"]
+  },
+  "mixins": [
+    { "config": "spearswap.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
